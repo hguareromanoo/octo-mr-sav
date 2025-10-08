@@ -1,0 +1,39 @@
+# Octo Sales System Dependencies
+
+# AI/ML Framework
+pydantic-ai[openai]>=0.0.14
+langgraph>=0.2.0
+
+# Data Models
+pydantic>=2.0.0
+
+# Database & Graph
+neo4j>=5.0.0
+psycopg2-binary>=2.9.0
+pgvector>=0.1.0
+
+# API Framework
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# CLI & UI
+rich>=13.0.0
+click>=8.1.0
+
+# Queue/Workers
+redis>=5.0.0
+celery>=5.3.0
+
+# Utilities
+asyncio>=3.4.3
+uuid
+datetime
+typing-extensions>=4.8.0
+
+# Development & Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0
